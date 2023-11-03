@@ -14,11 +14,13 @@
     > login failure: Validation errors or no user found with that email. <br>
 
 * URL Endpoint: /forgetpassword
-* Description: after forgetting your password you can type your email in and receive a reset password link in your email to reset password
+* Description: after forgetting your password you can type your email in and receive a reset password link in your email to reset your password
 * Response: 
     > Successful email sending: check your email for reset your password<br>
     > Email sending failure: Validation errors or no user found with that email. <br>
 
 * URL Endpoint: /resetpassword
-* Description: 
+* Description: when the user clicks on the link in his email he will be directed to the window where he has to creat new password
 * Response:
+    > Successful resetting password: your password was updated successfully you can login using your new account<br>
+    > resetting password failure: Validation errors or token expired <br>
