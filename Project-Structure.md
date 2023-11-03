@@ -1,0 +1,37 @@
+# Structure
+
+- **node_modules**
+- **public**
+- **src**
+  - **Api**
+    - `authApi.js`
+    - `userApi.js`
+  - **assets**
+    - `react.svg`
+  - **component**
+    - **auth**
+      - `ActivateEmail.jsx`
+      - `forgetPassword.jsx`
+      - `login.jsx`
+      - `register.jsx`
+      - `resetPassword.jsx`
+    - **home**
+      - `landingPage.jsx`
+  - **users**
+    - `client.jsx`
+    - `livreur.jsx`
+- `App.css`
+- `App.jsx`
+- `index.css`
+- `main.jsx`
+- `.dockerignore`
+- `.eslintrc.cjs`
+- `.gitignore`
+- `Dockerfile`
+- `index.html`
+- `package-lock.json`
+- `package.json`
+- `postcss.config.js`
+- `README.md`
+- `tailwind.config.js`
+- `vite.config.js`
